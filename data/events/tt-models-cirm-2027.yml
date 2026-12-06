@@ -1,0 +1,17 @@
+id: tt-models-cirm-2027
+name: Interfacing Models and Formalizations of Type Theories
+type: workshop
+areas:
+  - types
+  - theorem-proving
+  - semantics
+start_date: 2027-03-22
+end_date: 2027-03-26
+location: Marseille
+country: France
+description: >-
+  CIRM workshop on the semantics of type theories and their formalization in
+  proof assistants.
+url: https://conferences.cirm-math.fr/3688.html
+last_verified: 2026-12-06
+notes: Contributed talks are proposed when pre-registering.

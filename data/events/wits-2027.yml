@@ -1,0 +1,21 @@
+id: wits-2027
+name: Workshop on the Implementation of Type Systems
+acronym: WITS 2027
+type: workshop
+areas:
+  - types
+  - programming-languages
+deadline: 2026-11-11T23:59:00
+deadline_timezone: AoE
+start_date: 2027-01-16
+end_date: 2027-01-16
+location: Mexico City
+country: Mexico
+colocated_with: POPL 2027
+description: >-
+  Talks and roundtables for implementers of languages with advanced type
+  systems, focused on the practical problems of building type checkers and
+  inference engines.
+url: https://wits2027.github.io/
+last_verified: 2026-12-06
+notes: Non-archival. Registration is free.

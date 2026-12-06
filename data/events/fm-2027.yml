@@ -10,6 +10,8 @@ start_date: 2027-10-18
 end_date: 2027-10-22
 location: Athens
 country: Greece
-description: The Formal Methods Europe flagship symposium, held every autumn from 2027.
-url: https://www.fmeurope.org/symposia/
-last_verified: 2026-11-17
+description: >-
+  The Formal Methods Europe flagship symposium, held every autumn from 2027;
+  the 2027 edition is at the Eugenides Foundation.
+url: https://conf.researchr.org/home/fm-2027
+last_verified: 2026-12-06

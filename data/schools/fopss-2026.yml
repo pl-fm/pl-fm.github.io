@@ -1,0 +1,23 @@
+id: fopss-2026
+name: Summer School on Foundations of Programming and Software Systems
+acronym: FoPSS 2026
+type: summer-school
+areas:
+  - programming-languages
+  - verification
+  - types
+  - semantics
+eligibility:
+  - phd
+  - students
+  - everyone
+start_date: 2026-07-13
+end_date: 2026-07-17
+location: Lisbon
+country: Portugal
+description: >-
+  On emerging approaches to reasoning about programs and proofs: concurrent
+  separation logic, session types, refinement types, effect handlers, and
+  proof-theoretic compilation. Held the week before FLoC 2026.
+url: https://lcaires.github.io/fopps2026/
+last_verified: 2026-12-06

@@ -12,7 +12,8 @@ eligibility:
   - students
   - everyone
 recurring: annual
-dates_tba: true
+start_date: 2027-06-21
+end_date: 2027-07-02
 location: Eugene, Oregon
 country: United States
 application_deadline_tba: true
@@ -20,6 +21,6 @@ description: >-
   A two-week school on the foundations of programming languages, with lectures
   on type theory, semantics, program logics, and proof assistants. Held at the
   University of Oregon since 2002.
-url: https://www.cs.uoregon.edu/research/summerschool/
-last_verified: 2026-11-17
-notes: The school usually runs in late June.
+url: https://pages.uoregon.edu/oplss/summer27/
+last_verified: 2026-12-06
+notes: The 2027 theme is Types, Proofs, Verification, and AI.

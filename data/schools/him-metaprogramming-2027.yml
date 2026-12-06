@@ -1,0 +1,23 @@
+id: him-metaprogramming-2027
+name: Metaprogramming for the Formalizing Mathematician
+type: summer-school
+areas:
+  - theorem-proving
+  - programming-languages
+  - functional-programming
+eligibility:
+  - phd
+  - postdocs
+  - everyone
+start_date: 2027-04-19
+end_date: 2027-04-23
+location: Bonn
+country: Germany
+application_deadline: 2026-12-18
+funding: Global Mobility Fellowships for participants from the Global South
+description: >-
+  A Hausdorff Institute special-topic school on metaprogramming in Lean:
+  writing tactics, elaborators, and automation for formalized mathematics.
+url: https://math-events.uni-bonn.de/event/1555/
+last_verified: 2026-12-06
+notes: Participants need prior experience with Lean.

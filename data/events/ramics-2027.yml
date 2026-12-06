@@ -1,0 +1,22 @@
+id: ramics-2027
+name: International Conference on Relational and Algebraic Methods in Computer Science
+acronym: RAMiCS 2027
+type: conference
+areas:
+  - logic
+  - semantics
+  - verification
+deadlines:
+  - label: Abstract
+    date: 2027-01-08
+  - label: Paper
+    date: 2027-01-22
+start_date: 2027-08-16
+end_date: 2027-08-20
+location: Hoedspruit
+country: South Africa
+description: >-
+  Relation algebras, Kleene algebras, and related algebraic formalisms, with
+  applications to program semantics, verification, and specification.
+url: https://ramics-conf.github.io/2027/
+last_verified: 2026-12-06

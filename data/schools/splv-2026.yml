@@ -1,0 +1,27 @@
+id: splv-2026
+name: Scottish Programming Languages and Verification Summer School
+acronym: SPLV 2026
+type: summer-school
+areas:
+  - programming-languages
+  - verification
+  - types
+  - semantics
+eligibility:
+  - phd
+  - students
+  - everyone
+recurring: annual
+start_date: 2026-08-03
+end_date: 2026-08-07
+location: Glasgow
+country: United Kingdom
+application_deadline: 2026-06-30
+funding: Academic early rate £260; subsidised en-suite accommodation for £195
+description: >-
+  Core courses on types and lambda calculus, model checking with PRISM, and
+  category theory, plus contributed courses on fixpoint logics, dependent
+  types, and functional compilers, at the University of Glasgow.
+url: https://spli.scot/splv/2026-glasgow
+last_verified: 2026-12-06
+notes: The deadline is for the early registration rate.

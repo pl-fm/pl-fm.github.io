@@ -1,0 +1,24 @@
+id: isr-2026
+name: International School on Rewriting
+acronym: ISR 2026
+type: summer-school
+areas:
+  - logic
+  - semantics
+  - theorem-proving
+eligibility:
+  - students
+  - phd
+  - everyone
+start_date: 2026-07-12
+end_date: 2026-07-16
+location: Nijmegen
+country: Netherlands
+funding: €1000 early registration, including shared room, meals, and excursion
+description: >-
+  A basic track on first-order term rewriting and an advanced track on recent
+  developments and applications, organised under IFIP WG 1.6 at Radboud
+  University.
+url: https://isr2026.cs.ru.nl/
+last_verified: 2026-12-06
+notes: The next edition is planned for 2028.

@@ -1,0 +1,20 @@
+id: rrrr-2027
+name: Workshop on Reproducibility and Replication of Research Results
+acronym: RRRR 2027
+type: workshop
+areas:
+  - formal-methods
+  - verification
+deadline: 2027-02-11T23:59:00
+deadline_timezone: AoE
+start_date: 2027-04-10
+end_date: 2027-04-10
+location: Copenhagen
+country: Denmark
+colocated_with: ETAPS 2027
+description: >-
+  Replication studies, artifact evaluation, and new approaches to
+  reproducibility in formal methods and software engineering research.
+url: https://qcomp.org/rrrr/2027/
+last_verified: 2026-12-06
+notes: Dates may shift once the ETAPS 2027 early registration deadline is known.

@@ -1,0 +1,25 @@
+id: petri-nets-2027
+name: International Conference on Application and Theory of Petri Nets and Concurrency
+acronym: Petri Nets 2027
+type: conference
+areas:
+  - concurrency
+  - formal-methods
+  - model-checking
+deadlines:
+  - label: Abstract
+    date: 2027-01-15T23:59:00
+    timezone: AoE
+  - label: Paper
+    date: 2027-01-22T23:59:00
+    timezone: AoE
+start_date: 2027-06-21
+end_date: 2027-06-25
+location: Rennes
+country: France
+description: >-
+  Theory and applications of Petri nets and related models of concurrency,
+  distributed systems, and their analysis. Workshops and tutorials run on
+  21–22 June, the main conference from 23 to 25 June.
+url: http://conf-2027.petrinet.net/
+last_verified: 2026-12-06

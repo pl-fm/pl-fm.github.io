@@ -1,0 +1,27 @@
+id: vtsa-2026
+name: Summer School on Verification Technology, Systems and Applications
+acronym: VTSA 2026
+type: summer-school
+areas:
+  - verification
+  - logic
+  - theorem-proving
+  - model-checking
+eligibility:
+  - students
+  - phd
+  - postdocs
+recurring: annual
+start_date: 2026-08-24
+end_date: 2026-08-28
+location: Saarbrücken
+country: Germany
+application_deadline: 2026-07-05
+funding: Free of charge, including lunches; travel and accommodation not covered
+description: >-
+  Lectures on SAT and SMT solving, reasoning about data structures with CDSAT,
+  termination analysis, and verification of arithmetic circuits, at the Max
+  Planck Institute for Informatics.
+url: https://conferences.mpi-inf.mpg.de/rg1/vtsa26/
+last_verified: 2026-12-06
+notes: Limited to 40 participants.

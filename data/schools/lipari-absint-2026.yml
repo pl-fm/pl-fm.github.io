@@ -1,0 +1,25 @@
+id: lipari-absint-2026
+name: Lipari Summer School on Abstract Interpretation
+acronym: Lipari AbsInt 2026
+type: summer-school
+areas:
+  - program-analysis
+  - semantics
+  - verification
+eligibility:
+  - students
+  - phd
+  - postdocs
+start_date: 2026-08-30
+end_date: 2026-09-05
+location: Lipari
+country: Italy
+application_deadline: 2026-07-30
+funding: €650 before 30 June, €750 after; includes transfers from Catania
+description: >-
+  A week of courses on the theory and practice of abstract interpretation,
+  from industrial analyzers such as Astrée and Goblint to memory abstractions
+  and verified analyzers.
+url: https://absint26.liparischool.it/
+last_verified: 2026-12-06
+notes: The student track awards ECTS credits after a written exam.

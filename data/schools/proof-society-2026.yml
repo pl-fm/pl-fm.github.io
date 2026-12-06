@@ -1,0 +1,22 @@
+id: proof-society-2026
+name: International School and Workshop on Proof Theory
+acronym: Proof Society 2026
+type: summer-school
+areas:
+  - logic
+  - theorem-proving
+eligibility:
+  - students
+  - phd
+  - everyone
+recurring: annual
+start_date: 2026-09-07
+end_date: 2026-09-11
+location: Aussois
+country: France
+description: >-
+  The Proof Society's annual school and workshop: morning lectures and afternoon
+  contributed talks on structural and applied proof theory, formalised proofs,
+  linear logic, and proof complexity.
+url: https://proofsociety26.sciencesconf.org/
+last_verified: 2026-12-06

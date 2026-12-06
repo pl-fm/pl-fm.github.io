@@ -7,7 +7,13 @@ areas:
   - logic
   - verification
   - types
-deadline_tba: true
+deadlines:
+  - label: Abstract
+    date: 2027-02-08T23:59:00
+    timezone: AoE
+  - label: Paper
+    date: 2027-02-15T23:59:00
+    timezone: AoE
 start_date: 2027-08-02
 end_date: 2027-08-07
 location: Glasgow
@@ -16,5 +22,7 @@ description: >-
   Held at the University of Strathclyde, co-located with the SPLV summer school
   in Edinburgh.
 url: https://itp-conference-2027.github.io/
-last_verified: 2026-11-17
-notes: Dates are provisional.
+last_verified: 2026-12-06
+notes: >-
+  The main conference runs 3–6 August; the 2–7 August range includes
+  workshops. Workshop proposals are due 14 January 2027.
