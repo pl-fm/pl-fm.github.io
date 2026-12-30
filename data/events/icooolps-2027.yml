@@ -1,0 +1,21 @@
+id: icooolps-2027
+name: >-
+  Workshop on Implementation, Compilation, Optimization of OO Languages,
+  Programs and Systems
+acronym: ICOOOLPS 2027
+type: workshop
+areas:
+  - compilers
+  - programming-languages
+deadline_tba: true
+dates_tba: true
+location: Turin
+country: Italy
+colocated_with: ECOOP 2027
+description: >-
+  Language implementation and optimization, OO and beyond: VMs and runtimes,
+  compiler toolchains, static, adaptive, and speculative optimization, and
+  benchmarking methodology.
+url: https://2027.ecoop.org/home/ICOOOLPS-2027
+last_verified: 2026-12-30
+notes: Held during the ECOOP week, 28 June to 2 July; the workshop day is not yet announced.

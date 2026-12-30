@@ -1,0 +1,23 @@
+id: vassal-2027
+name: >-
+  VASSAL Workshop and Demo Day on Formal Methods for System Design, Analysis,
+  and Verification
+acronym: VASSAL 2027
+type: workshop
+areas:
+  - formal-methods
+  - verification
+  - synthesis
+deadline_tba: true
+start_date: 2027-04-10
+end_date: 2027-04-10
+location: Copenhagen
+country: Denmark
+colocated_with: ETAPS 2027
+description: >-
+  Model-based design, formal and probabilistic analysis, synthesis, and
+  specification, with industrial use in automotive and aerospace; run by the
+  VASSAL Horizon Europe project.
+url: https://vassal.fit.vut.cz/vassal-workshop-and-demo-day-on-formal-methods-for-system-design-analysis-and-verification
+last_verified: 2026-12-30
+notes: No call for submissions has been posted yet.

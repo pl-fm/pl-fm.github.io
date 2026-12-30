@@ -1,0 +1,20 @@
+id: veriprop-2027
+name: Workshop on Verification of Probabilistic Programs
+acronym: VeriProP 2027
+type: workshop
+areas:
+  - probabilistic-programming
+  - verification
+  - program-analysis
+deadline_tba: true
+start_date: 2027-07-20
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Tool-supported verification of probabilistic programs, models, and systems:
+  exact inference, abstract interpretation, and deductive verification.
+url: https://veriprop.github.io/2027/
+last_verified: 2026-12-30
+notes: Submissions are 1–2 page extended abstracts; there are no formal proceedings.

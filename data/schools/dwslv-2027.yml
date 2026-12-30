@@ -15,11 +15,14 @@ start_date: 2027-01-18
 end_date: 2027-01-22
 location: Leiden
 country: Netherlands
-application_deadline: 2027-01-07
+application_deadline: 2027-01-10
 description: >-
   Foundational and advanced courses on proof formalisation, cyclic proofs,
   concurrency, coalgebra, guarded type theory, runtime verification, and
   behavioural types, at Leiden University.
 url: https://www.cyclic-structures.nl/winter-school/2027.html
-last_verified: 2026-11-17
-notes: Early registration closes on 14 December 2026.
+last_verified: 2026-12-30
+notes: >-
+  The deadline is for late registration (€250); early registration (€200)
+  closed on 17 December 2026. Fees include lunches, a reception, and the social
+  dinner; participants arrange their own accommodation.

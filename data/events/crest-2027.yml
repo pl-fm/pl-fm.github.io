@@ -1,0 +1,23 @@
+id: crest-2027
+name: >-
+  Workshop on Formal Reasoning about Causation, Responsibility, and
+  Explanations in Science and Technology
+acronym: CREST 2027
+type: workshop
+areas:
+  - formal-methods
+  - logic
+  - verification
+deadline: 2027-05-04T23:59:00
+deadline_timezone: AoE
+start_date: 2027-07-20
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Causal specification languages and logics, actual causality in hybrid,
+  cyber-physical, and ML systems, accountability, explainability, and fault
+  ascription.
+url: https://crest2027.github.io/
+last_verified: 2026-12-30

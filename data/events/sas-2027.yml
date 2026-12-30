@@ -1,0 +1,20 @@
+id: sas-2027
+name: Static Analysis Symposium
+acronym: SAS 2027
+type: symposium
+areas:
+  - program-analysis
+  - semantics
+  - verification
+deadline_tba: true
+start_date: 2027-10-11
+end_date: 2027-10-12
+location: Prague
+country: Czechia
+colocated_with: SPLASH 2027
+description: >-
+  The main venue for static analysis theory and practice, including abstract
+  interpretation, data-flow analysis, and verification.
+url: https://2027.splashcon.org/home/sas-2027
+last_verified: 2026-12-30
+notes: Artifact submission is due 14 May 2027 (AoE); the paper deadline is not yet announced.

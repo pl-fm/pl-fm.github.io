@@ -1,0 +1,21 @@
+id: soap-2027
+name: ACM SIGPLAN International Workshop on the State Of the Art in Program Analysis
+acronym: SOAP 2027
+type: workshop
+areas:
+  - program-analysis
+  - programming-languages
+deadline: 2027-03-06T23:59:00
+deadline_timezone: AoE
+start_date: 2027-06-06
+end_date: 2027-06-06
+location: Atlanta, Georgia
+country: United States
+colocated_with: PLDI 2027
+description: >-
+  Static and dynamic program analysis for mainstream languages: frameworks,
+  industrial applications, tool demos, and combining analysis with LLMs and
+  agents.
+url: https://pldi27.sigplan.org/home/SOAP-2027
+last_verified: 2026-12-30
+notes: 4–6 page papers. Notification is 15 April 2027.

@@ -5,7 +5,13 @@ type: symposium
 areas:
   - formal-methods
   - verification
-deadline_tba: true
+deadlines:
+  - label: Abstract
+    date: 2027-04-08T23:59:00
+    timezone: AoE
+  - label: Paper
+    date: 2027-04-15T23:59:00
+    timezone: AoE
 start_date: 2027-10-18
 end_date: 2027-10-22
 location: Athens
@@ -13,5 +19,6 @@ country: Greece
 description: >-
   The Formal Methods Europe flagship symposium, held every autumn from 2027;
   the 2027 edition is at the Eugenides Foundation.
+colocated_with: FMICS 2027
 url: https://conf.researchr.org/home/fm-2027
-last_verified: 2026-12-06
+last_verified: 2026-12-30

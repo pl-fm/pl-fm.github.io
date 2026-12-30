@@ -1,0 +1,22 @@
+id: vqc-2027
+name: Workshop on Verification of Quantum Computing
+acronym: VQC 2027
+type: workshop
+areas:
+  - quantum
+  - verification
+  - formal-methods
+deadline: 2027-05-01T23:59:00
+deadline_timezone: AoE
+start_date: 2027-07-19
+end_date: 2027-07-19
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Verification of quantum software and hardware: programs, compilers,
+  simulators, error-correction protocols, fault-tolerant architectures, and
+  resource estimates.
+url: https://verifiedqc.github.io/2027/
+last_verified: 2026-12-30
+notes: Presentation-only, with no formal proceedings. Notification is 15 May 2027.

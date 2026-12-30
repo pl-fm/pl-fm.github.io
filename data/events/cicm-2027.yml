@@ -7,7 +7,13 @@ areas:
   - logic
   - formal-methods
   - types
-deadline_tba: true
+deadlines:
+  - label: Abstract
+    date: 2027-03-14
+  - label: Paper
+    date: 2027-03-24
+  - label: Presentation-only paper
+    date: 2027-05-19
 start_date: 2027-07-19
 end_date: 2027-07-23
 location: Erlangen
@@ -16,4 +22,5 @@ description: >-
   On formal mathematics, interactive and automated theorem proving, and
   mathematical knowledge management.
 url: https://cicm-conference.org/2027/cicm.php
-last_verified: 2026-11-17
+last_verified: 2026-12-30
+notes: Rebuttals are due 13 May and notifications are sent on 26 May 2027.

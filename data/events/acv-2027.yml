@@ -1,0 +1,19 @@
+id: acv-2027
+name: Workshop on Abstract and Concrete Techniques in Verification
+acronym: ACV 2027
+type: workshop
+areas:
+  - verification
+  - semantics
+  - formal-methods
+deadline_tba: true
+start_date: 2027-07-19
+end_date: 2027-07-19
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Connects abstract mathematical semantics, such as lattices and categories,
+  with concrete verification algorithms and methods.
+url: https://acv-ws.github.io/2027/
+last_verified: 2026-12-30

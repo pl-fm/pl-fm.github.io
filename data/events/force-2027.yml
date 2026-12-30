@@ -1,0 +1,25 @@
+id: force-2027
+name: Formal Reasoning for Compositional Systems Engineering
+acronym: FORCE 2027
+type: workshop
+areas:
+  - formal-methods
+  - verification
+  - logic
+deadlines:
+  - label: Extended abstract
+    date: 2027-04-30
+start_date: 2027-07-20
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Formal methods and computational logic for proving properties of
+  interconnected engineering systems, where failures often stem from how
+  components are composed.
+url: https://ces.eecs.umich.edu/force/27/
+last_verified: 2026-12-30
+notes: >-
+  Extended abstracts of up to 3 pages; no formal proceedings. Notification is
+  15 May 2027. The call gives no timezone for the deadline.

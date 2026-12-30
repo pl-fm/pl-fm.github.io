@@ -1,0 +1,20 @@
+id: plf-plaid-2027
+name: Workshop on Theory and Practice of Decentralised and Local-First Software
+acronym: PLF+PLAID 2027
+type: workshop
+areas:
+  - programming-languages
+  - concurrency
+  - verification
+deadline_tba: true
+dates_tba: true
+location: Turin
+country: Italy
+colocated_with: ECOOP 2027
+description: >-
+  Language design, tools, and static and dynamic verification for
+  decentralised and local-first applications; a merger of the PLF and PLAID
+  workshops.
+url: https://2027.ecoop.org/home/plf-plaid-2027
+last_verified: 2026-12-30
+notes: Held during the ECOOP week, 28 June to 2 July; the workshop day is not yet announced.

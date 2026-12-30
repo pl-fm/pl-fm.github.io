@@ -1,0 +1,22 @@
+id: trustedsoftwair-2027
+name: International Workshop on Building Trusted Software with AI
+acronym: TrustedSoftwAIr 2027
+type: workshop
+areas:
+  - verification
+  - theorem-proving
+  - synthesis
+  - programming-languages
+deadline: 2026-11-17T23:59:00
+deadline_timezone: AoE
+start_date: 2027-04-26
+end_date: 2027-04-26
+location: Dublin
+country: Ireland
+colocated_with: ICSE 2027
+description: >-
+  Using AI to build provably correct software: AI-driven proof engineering,
+  specification formalization, neuro-symbolic and agentic verification, and
+  trustworthy code synthesis.
+url: https://conf.researchr.org/home/icse-2027/trustedsoftwair-2027
+last_verified: 2026-12-30

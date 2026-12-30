@@ -1,0 +1,20 @@
+id: vortex-2027
+name: Workshop on Verification and Monitoring at Runtime Execution
+acronym: VORTEX 2027
+type: workshop
+areas:
+  - verification
+  - program-analysis
+  - formal-methods
+deadline_tba: true
+dates_tba: true
+location: Turin
+country: Italy
+colocated_with: ECOOP 2027
+description: >-
+  Runtime monitoring and runtime verification, including telemetry and
+  performance monitoring, and hybrid approaches combining formal methods,
+  program analysis, testing, and AI.
+url: https://2027.ecoop.org/home/vortex-2027
+last_verified: 2026-12-30
+notes: Held during the ECOOP week, 28 June to 2 July; the workshop day is not yet announced.

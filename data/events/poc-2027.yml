@@ -1,0 +1,25 @@
+id: poc-2027
+name: Principles of Certification Workshop
+acronym: PoC 2027
+type: workshop
+areas:
+  - verification
+  - formal-methods
+  - logic
+deadlines:
+  - label: Extended abstract
+    date: 2027-04-29
+start_date: 2027-07-19
+end_date: 2027-07-19
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  First edition. Certificates that witness correct verification: ranking
+  functions, invariants, UNSAT proofs, barrier and Lyapunov functions,
+  supermartingales, and neural certificates.
+url: https://theory.liacs.nl/poc2027/
+last_verified: 2026-12-30
+notes: >-
+  Extended abstracts of up to 3 pages; no proceedings. Notification is 15 May
+  2027. The call gives no timezone for the deadline.

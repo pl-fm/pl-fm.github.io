@@ -1,0 +1,20 @@
+id: synt-2027
+name: Workshop on Synthesis
+acronym: SYNT 2027
+type: workshop
+areas:
+  - synthesis
+  - formal-methods
+  - verification
+deadline_tba: true
+start_date: 2027-07-20
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Synthesis of computing systems: algorithms, decidability, tools, benchmarks,
+  and evaluations, including synthesis with LLMs. Hosts the SYNTCOMP and SyGuS
+  competitions.
+url: https://synt2027.github.io/
+last_verified: 2026-12-30

@@ -1,0 +1,20 @@
+id: fmaai-2027
+name: Workshop on Formal Methods for Agentic AI
+acronym: FMAAI 2027
+type: workshop
+areas:
+  - formal-methods
+  - verification
+  - security
+deadline_tba: true
+start_date: 2027-07-19
+end_date: 2027-07-19
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Temporal logics, state machines, and invariants as verifiable safety,
+  security, and privacy guardrails for AI agents, including autoformalization
+  and runtime verification.
+url: https://fmaai2027.github.io/
+last_verified: 2026-12-30

@@ -1,0 +1,27 @@
+id: tase-2027
+name: International Symposium on Theoretical Aspects of Software Engineering
+acronym: TASE 2027
+type: symposium
+areas:
+  - formal-methods
+  - verification
+  - program-analysis
+  - model-checking
+deadlines:
+  - label: Abstract
+    date: 2027-02-19
+  - label: Paper
+    date: 2027-02-26
+start_date: 2027-07-28
+end_date: 2027-07-30
+location: Hong Kong
+country: China
+description: >-
+  Formal methods, verification and testing, theories of software engineering,
+  and AI for formal methods, including model checking, program analysis, and
+  type systems.
+url: https://easychair.org/cfp/TASE2027
+last_verified: 2026-12-30
+notes: >-
+  There is no conference website yet, so the link is to the EasyChair call,
+  which gives no timezone for the deadlines.

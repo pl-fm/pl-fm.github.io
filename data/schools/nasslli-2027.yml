@@ -1,0 +1,23 @@
+id: nasslli-2027
+name: North American Summer School in Logic, Language and Information
+acronym: NASSLLI 2027
+type: summer-school
+areas:
+  - logic
+  - semantics
+eligibility:
+  - students
+  - phd
+  - postdocs
+start_date: 2027-06-21
+end_date: 2027-06-25
+location: Manhattan, Kansas
+country: United States
+application_deadline_tba: true
+description: >-
+  A week of interdisciplinary courses at the interface of logic, language, and
+  computation, for advanced undergraduates, graduate students, and postdocs,
+  hosted by the Department of Philosophy at Kansas State University.
+url: https://salogan.github.io/nasslli2027/
+last_verified: 2026-12-30
+notes: Student scholarships are planned; registration details are not yet posted.

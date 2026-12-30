@@ -1,0 +1,18 @@
+id: debt-2027
+name: Workshop on Future Debugging Techniques
+acronym: DEBT 2027
+type: workshop
+areas:
+  - program-analysis
+  - programming-languages
+deadline_tba: true
+dates_tba: true
+location: Turin
+country: Italy
+colocated_with: ECOOP 2027
+description: >-
+  Debugging and program analysis: dynamic, static, symbolic, and hybrid
+  approaches, root-cause analysis, observability, and AI-assisted debugging.
+url: https://2027.ecoop.org/home/debt-2027
+last_verified: 2026-12-30
+notes: Held during the ECOOP week, 28 June to 2 July; the workshop day is not yet announced.
