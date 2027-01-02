@@ -1,0 +1,23 @@
+id: act-2027
+name: International Conference on Applied Category Theory
+acronym: ACT 2027
+type: conference
+areas:
+  - logic
+  - semantics
+deadlines:
+  - label: Abstract
+    date: 2027-03-14T23:59:00
+    timezone: AoE
+  - label: Paper
+    date: 2027-03-21T23:59:00
+    timezone: AoE
+start_date: 2027-06-28
+end_date: 2027-07-02
+location: Cambridge, Massachusetts
+country: United States
+description: >-
+  Applications of category theory in computer science, logic, engineering, the
+  sciences, and other fields.
+url: https://zardini.mit.edu/act2027/
+last_verified: 2027-01-01

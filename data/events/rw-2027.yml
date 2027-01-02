@@ -1,0 +1,23 @@
+id: rw-2027
+name: Rust Verification Workshop
+acronym: RW 2027
+type: workshop
+areas:
+  - verification
+  - programming-languages
+  - formal-methods
+deadline: 2027-01-24T23:59:00
+deadline_timezone: AoE
+start_date: 2027-04-12
+end_date: 2027-04-13
+location: Copenhagen
+country: Denmark
+colocated_with: ETAPS 2027
+description: >-
+  Brings together language designers, application developers, and builders of
+  formal verification tools to discuss the verification of Rust programs.
+url: https://sites.google.com/view/rustverify2027
+last_verified: 2027-01-01
+notes: >-
+  Talk and demo proposals of up to 2 pages; there are no published
+  proceedings.

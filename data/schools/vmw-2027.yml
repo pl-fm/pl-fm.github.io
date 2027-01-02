@@ -1,0 +1,22 @@
+id: vmw-2027
+name: Verification Mentoring Workshop
+acronym: VMW 2027
+type: mentoring
+areas:
+  - verification
+  - formal-methods
+eligibility:
+  - students
+  - phd
+  - postdocs
+start_date: 2027-07-20
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+application_deadline_tba: true
+description: >-
+  Mentoring and career advice for senior undergraduates and junior researchers
+  in computer-aided verification, with talks and panels; co-located with CAV
+  2027.
+url: https://conferences.i-cav.org/2027/mentoring-workshop/
+last_verified: 2027-01-01

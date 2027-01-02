@@ -1,0 +1,20 @@
+id: smt-2027
+name: Workshop on Satisfiability Modulo Theories
+acronym: SMT 2027
+type: workshop
+areas:
+  - logic
+  - theorem-proving
+  - verification
+start_date: 2027-07-19
+end_date: 2027-07-20
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Brings together researchers and users of SMT tools and techniques.
+url: https://smt-workshop.cs.uiowa.edu/2027/
+last_verified: 2027-01-01
+notes: >-
+  Dates are from the CAV 2027 program; check the workshop site for the
+  submission deadline.

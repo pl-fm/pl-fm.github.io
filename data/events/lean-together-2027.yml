@@ -1,0 +1,20 @@
+id: lean-together-2027
+name: Lean Together
+acronym: Lean Together 2027
+type: community-meeting
+areas:
+  - theorem-proving
+  - formal-methods
+deadlines:
+  - label: Talk abstract
+    date: 2027-01-04
+start_date: 2027-02-15
+end_date: 2027-02-19
+location: Online
+description: >-
+  Annual meeting for users and developers of Lean and its libraries, on
+  formalized mathematics, software verification, and community infrastructure.
+url: https://leanprover-community.github.io/lt2027/
+last_verified: 2027-01-01
+notes: >-
+  Free and open to everyone, including newcomers to proof assistants.

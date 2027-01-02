@@ -5,8 +5,14 @@ type: workshop
 areas:
   - programming-languages
   - compilers
-deadline: 2026-12-14T23:59:00
-deadline_timezone: AoE
+deadlines:
+  - label: Extended abstract
+    date: 2026-12-14T23:59:00
+    timezone: AoE
+  - label: Talk proposal and blog post
+    date: 2026-12-21T23:59:00
+    timezone: AoE
+    note: Extended from 14 December
 start_date: 2027-03-16
 end_date: 2027-03-16
 location: Kyoto
@@ -16,4 +22,4 @@ description: >-
   Design, implementation, and tooling of language runtimes and virtual
   machines, including JIT compilation, garbage collection, and interpreters.
 url: https://2027.programming-conference.org/home/MoreVMs-2027
-last_verified: 2026-12-06
+last_verified: 2027-01-01

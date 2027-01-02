@@ -1,0 +1,20 @@
+id: fmcad-2027
+name: Conference on Formal Methods in Computer-Aided Design
+acronym: FMCAD 2027
+type: conference
+areas:
+  - formal-methods
+  - verification
+  - model-checking
+  - synthesis
+deadline_tba: true
+start_date: 2027-10-26
+end_date: 2027-10-30
+location: New York City, New York
+country: United States
+colocated_with: VSTTE 2027
+description: >-
+  Theory and applications of formal methods in hardware and system
+  verification, covering specification, synthesis, and testing.
+url: https://fmcad.org/FMCAD27/
+last_verified: 2027-01-01

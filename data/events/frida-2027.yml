@@ -19,5 +19,5 @@ description: >-
   concurrent systems: modelling, correctness properties such as linearizability,
   theorem proving, model checking, parameterized verification, and synthesis.
 url: https://popl27.sigplan.org/home/frida-2027
-last_verified: 2026-11-17
+last_verified: 2027-01-01
 notes: Non-archival; already-published results are welcome.

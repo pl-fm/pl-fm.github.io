@@ -1,0 +1,21 @@
+id: hyper-2027
+name: "Workshop on Hyperproperties: Advances in Theory and Applications"
+acronym: HYPER 2027
+type: workshop
+areas:
+  - verification
+  - security
+  - logic
+start_date: 2027-07-19
+end_date: 2027-07-19
+location: Amsterdam
+country: Netherlands
+colocated_with: CAV 2027
+description: >-
+  Specification, analysis, and applications of hyperproperties, which relate
+  multiple executions of a system.
+url: https://hyperworkshop27.cispa.io/
+last_verified: 2027-01-01
+notes: >-
+  Dates are from the CAV 2027 program; check the workshop site for the
+  submission deadline.

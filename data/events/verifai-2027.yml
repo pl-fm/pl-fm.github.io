@@ -1,0 +1,24 @@
+id: verifai-2027
+name: Workshop on the Interplay between Artificial Intelligence and Formal Verification
+acronym: VERIFAI 2027
+type: workshop
+areas:
+  - verification
+  - formal-methods
+  - program-analysis
+deadlines:
+  - label: Full paper or extended abstract
+    date: 2027-01-15T23:59:00
+    timezone: AoE
+start_date: 2027-03-21
+end_date: 2027-03-24
+location: Villebrumier
+country: France
+description: >-
+  AI for generating, specifying, proving, and testing software, and
+  verification techniques for controlling AI-produced code and AI systems.
+url: https://www.laser-foundation.org/verifai-2027/
+last_verified: 2027-01-01
+notes: >-
+  The January deadline is firm. Versions for the LNCS proceedings are due
+  after the workshop, on 15 May 2027.

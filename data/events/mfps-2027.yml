@@ -1,0 +1,20 @@
+id: mfps-2027
+name: Conference on Mathematical Foundations of Programming Semantics
+acronym: MFPS 2027
+type: conference
+areas:
+  - semantics
+  - programming-languages
+  - logic
+  - types
+deadline_tba: true
+start_date: 2027-07-12
+end_date: 2027-07-16
+location: Erlangen
+country: Germany
+colocated_with: CALCO 2027
+description: >-
+  Mathematics, logic, and computer science related to models of computation,
+  and especially to the semantics of programming languages.
+url: https://www.coalg.org/calco-mfps-2027/mfps/
+last_verified: 2027-01-01

@@ -1,0 +1,24 @@
+id: wollic-2027
+name: Workshop on Logic, Language, Information and Computation
+acronym: WoLLIC 2027
+type: workshop
+areas:
+  - logic
+  - types
+  - formal-methods
+deadlines:
+  - label: Abstract
+    date: 2027-03-08
+  - label: Paper
+    date: 2027-03-15
+start_date: 2027-08-23
+end_date: 2027-08-26
+location: Helsinki
+country: Finland
+description: >-
+  An interdisciplinary forum on formal logic, computing and programming
+  theory, and natural language and reasoning.
+url: https://www.helsinki.fi/en/conferences/wollic-2027
+last_verified: 2027-01-01
+notes: >-
+  The call gives no timezone for the deadlines.

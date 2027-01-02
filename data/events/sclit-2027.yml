@@ -1,0 +1,22 @@
+id: sclit-2027
+name: Workshop on Computer Languages, Implementations, and Tools
+acronym: SCLIT 2027
+type: workshop
+areas:
+  - programming-languages
+  - compilers
+deadline: 2026-12-14T23:59:00
+deadline_timezone: AoE
+start_date: 2027-03-15
+end_date: 2027-03-16
+location: Kyoto
+country: Japan
+colocated_with: ‹Programming› 2027
+description: >-
+  Computer languages in all aspects: theory, implementation, and accompanying
+  tools.
+url: https://2027.programming-conference.org/home/sclit-2027
+last_verified: 2027-01-01
+notes: >-
+  The exact workshop day is not fixed yet; the ‹Programming› workshops run on
+  15 and 16 March.
